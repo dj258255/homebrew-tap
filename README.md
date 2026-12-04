@@ -9,5 +9,6 @@ brew install kkaebi
 ln -sfn "$(brew --prefix)/opt/kkaebi/Kkaebi.app" ~/Applications/Kkaebi.app
 ```
 
-- 소스에서 빌드합니다(Rust와 Xcode 명령줄 도구, 1~2분). 이 Mac에서 빌드하므로 서명·공증 없이도 Gatekeeper에 막히지 않습니다.
+- 소스에서 빌드합니다(Xcode 명령줄 도구 필요, 몇 분). 이 Mac에서 빌드하므로 서명·공증 없이도 Gatekeeper에 막히지 않습니다.
+- 처음 설치할 때 brew가 빌드용 Rust와 llvm을 받습니다(약 2.2GB). 실행에는 필요 없습니다.
 - 올리기: `brew upgrade kkaebi`
