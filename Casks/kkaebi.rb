@@ -14,7 +14,7 @@ cask "kkaebi" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Kkaebi.app"
   binary "#{appdir}/Kkaebi.app/Contents/MacOS/kkaebi"
