@@ -1,6 +1,6 @@
 cask "kkaebi" do
-  version "0.128.1"
-  sha256 "d63eabb753d480ad68b802bf0157e2bf4715560b02c914d78c88052d5a43d240"
+  version "0.128.2"
+  sha256 "f64d13f3bb876a2b13924a02e93b570c2fe100931b8b8b3123d012f1881cf0ed"
 
   url "https://github.com/dj258255/kkaebi/releases/download/v#{version}/Kkaebi-#{version}.dmg"
   name "Kkaebi"
