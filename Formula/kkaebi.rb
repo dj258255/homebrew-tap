@@ -1,8 +1,8 @@
 class Kkaebi < Formula
   desc "Rust terminal for macOS that reads Ghostty config and handles Korean input"
   homepage "https://github.com/dj258255/kkaebi"
-  url "https://github.com/dj258255/kkaebi/archive/refs/tags/v0.130.0.tar.gz"
-  sha256 "a08cf42ec6e364a50b1290c21864e78216d43815d28c509dd5432be4baa26c4b"
+  url "https://github.com/dj258255/kkaebi/archive/refs/tags/v0.131.0.tar.gz"
+  sha256 "f38192d425d064d8c40eabee8fd9cb068da21f91151657d9610f57bf9a92f89e"
   license "MIT"
   head "https://github.com/dj258255/kkaebi.git", branch: "main"
 
