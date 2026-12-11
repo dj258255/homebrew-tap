@@ -1,6 +1,6 @@
 cask "kkaebi" do
-  version "0.136.0"
-  sha256 "1a16408c2762251ce3d1c61ea7d393ca347c40931c44e89c3afbd9af65b647cc"
+  version "0.137.0"
+  sha256 "edc711ebbfb239cd286b786163159b6602e9b95d1b54fd1b295981e4d00ecd76"
 
   url "https://github.com/dj258255/kkaebi/releases/download/v#{version}/Kkaebi-#{version}.dmg"
   name "Kkaebi"
@@ -28,9 +28,4 @@ cask "kkaebi" do
     "~/Library/Preferences/com.dj258255.kkaebi.plist",
     "~/Library/Saved Application State/com.dj258255.kkaebi.savedState",
   ]
-
-  caveats <<~EOS
-    Kkaebi는 아직 Apple 서명·공증이 없습니다. 처음 열 때 macOS가 막으면
-    시스템 설정 > 개인정보 보호 및 보안 > "그래도 열기"를 한 번 누르세요.
-  EOS
 end
